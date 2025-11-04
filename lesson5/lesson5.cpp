@@ -20,12 +20,22 @@ int main()
 	int x = 5;
 	++x;//x=x+1
 	cout << x;
-	int x = 5;
+	x = 5;
 	--x;//x=x-1
 	cout << x;
 
 
-	int x = 10;
+
+	x = 5;
+	++x; // Increment x by 1 (x becomes 6)
+	--x; // Decrement x by 1 (x becomes 5 again)
+
+	cout << x << "\n"; // 5
+
+
+
+	///lesson6
+	x = 10;
 	int y = 3;
 
 	cout << (x + y) << "\n"; // 13
@@ -39,6 +49,68 @@ int main()
 	cout << z << "\n"; // 6
 	--z;
 	cout << z << "\n"; // 5
+
+
+
+	x = 10;
+	y = 3;
+	cout << (x / y) << "\n";   // Integer division, result is 3
+
+	double a = 10.0;
+	double b = 3.0;
+	cout << (a / b) << "\n";   // Decimal division, result is 3.333...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	int peopleInRoom = 0;
+
+	cout << "People in room: " << peopleInRoom << "\n";
+
+	// 3 people enter
+	peopleInRoom++;
+	cout << "One person entered. People in room: " << peopleInRoom << "\n";
+	peopleInRoom++;
+	cout << "One person entered. People in room: " << peopleInRoom << "\n";
+	peopleInRoom++;
+	cout << "One person entered. People in room: " << peopleInRoom << "\n";
+
+	// 1 person leaves
+	peopleInRoom--;
+	cout << "One person left. People in room: " << peopleInRoom << "\n";
+
+
+
+	cout << endl;
+
+
+	//Assignment Operators
+	x = 10;
+	x += 5;
+	cout << x;
+
+	cout << endl;
+
+	x = 10;
+	x -= 5;
+	cout << x;
+
+	cout << endl;
+	x = 10;
+	x *= 5;
+	cout << x;
+
 
 }
 
